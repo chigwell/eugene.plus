@@ -10,7 +10,7 @@ export const Data = {
   aboutMe: {
     label: "About Me",
     description:
-      "Hands-on technology leader and systems architect with 11+ years of engineering experience across mobile applications, enterprise platforms and AI products. Built iOS and Android applications from scratch for an internal audience of 50,000 at T Plus and led engineering teams delivering large-scale consumer e-commerce, including mobile apps for an audience of more than 7 million end users. Combine Python, React and TypeScript with mobile development skills in Cordova and Swift. Independently build and operate LLM7.io, a paid LLM API, using multi-agent development, with peak throughput of 28M+ tokens per minute. Bring technical product ownership, identity and access management experience, mentoring and hands-on delivery.",
+      "I’m a full-stack engineer and systems architect with 11+ years of experience building software and leading engineering teams. At the University of Cambridge, I work across the identity platform, from React interfaces and Python APIs built with Django to PostgreSQL databases and infrastructure on Google Cloud. I also built and run LLM7.io, a paid API that processes over 28 million tokens per minute at peak.",
     additionalDescription:
       "Awarded a UK Global Talent visa under the Exceptional Talent category in 2025; subsequently granted indefinite leave to remain (ILR) through an accelerated route.",
   },
@@ -20,7 +20,6 @@ export const Data = {
     technicalSkills: [
       "Python (Flask, FastAPI, Django)",
       "JavaScript / TypeScript (React, Node.js)",
-      "Mobile development (Cordova, Swift)",
       "LLM APIs, fine-tuning & MCP",
       "Multi-agent development",
       "SQL (PostgreSQL, MS SQL)",
@@ -33,6 +32,7 @@ export const Data = {
       "Git (GitLab, GitHub)",
       "Cypress, Jest, Pytest",
       "Linux (Ubuntu, Debian)",
+      "Mobile development (Cordova, Swift)",
     ],
     softSkills: [
       "Systems architecture",
@@ -79,7 +79,7 @@ export const Data = {
           period: "Sep. 2022 – Present",
           company: "University of Cambridge",
           description: [
-            "Own and re-architect Cambridge's identity platform supporting 30k active cards. Deliver a secure GCP stack with React, Django, PostgreSQL, Terraform and GitLab CI/CD, reducing defects and help-desk load.",
+            "Lead the redesign of Cambridge’s identity platform, which supports 30,000 active cards. Manage infrastructure and deployments with Terraform and GitLab CI/CD. The redesign has reduced defects and support requests.",
             "Modernised staff and student onboarding through myaccount.apps.cam.ac.uk and trusted REST APIs connecting CHRIS and CamSIS with identity and access management services.",
             "Mentored six DevOps hires and received the 2024 Contribution Reward for engineering impact.",
           ],
@@ -89,8 +89,8 @@ export const Data = {
         period: "Oct. 2020 - Feb. 2022",
         company: "L'Étual",
         description: [
-          "Owned the technical evolution of a consumer e-commerce platform with 20M monthly visits, including its web and mobile applications. Led the move from Oracle ATG to a Kafka-driven Java microservices marketplace with Vue SSR, onboarding thousands of partners while keeping the products online.",
-          "Led 3 SAFe squads comprising 21 Java/Vue developers plus QA through 28 sprints and 930+ tasks. During this period, Google Play ratings rose from 3.2 to 4.7, mobile downloads grew from 3M to 10M, and revenue increased from RUB 61bn to RUB 100bn.",
+          "Led the migration of an e-commerce platform with 20 million monthly visits from Oracle ATG to Java microservices, Kafka and a server-rendered Vue frontend. Kept the marketplace online while onboarding thousands of partners.",
+          "Led 21 Java and Vue developers across three teams alongside QA engineers. During this period, revenue grew from RUB 61 billion to RUB 100 billion. Our mobile apps reached over 7 million users as downloads grew from 3 million to 10 million and the Google Play rating rose from 3.2 to 4.7.",
         ],
       },
       {
